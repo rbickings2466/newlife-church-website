@@ -16,7 +16,6 @@
     "@tailwindcss/typography": "^0.5.20",
     "@tailwindcss/vite": "^4.1.13",
     "firebase": "^12.2.1",
-    "gray-matter": "^4.0.3",
     "lucide-react": "^0.542.0",
     "marked": "^18.4.0",
     "react": "^19.2.1",
