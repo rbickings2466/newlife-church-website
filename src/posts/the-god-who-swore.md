@@ -40,4 +40,4 @@ Find that promise in His Word. Hold it. Remind yourself that the God who made it
 
 The storms will come. But the anchor holds.
 
-*Come to church this Sunday as we continue our study in the book of Hebrews. All are welcome.*
+*Come to church this Sunday as we continue our study in our Advent series, **The Promise Seed**. All are welcome.*
