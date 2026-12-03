@@ -31,9 +31,9 @@ content:
         description: Optional — group posts under a series heading
 
       - name: image
-        label: Featured Image
-        type: image
-        description: "Upload a 1200×628 px image for best results on Facebook"
+        label: Featured Image (path)
+        type: string
+        description: "Upload your image to public/images/blog/ on GitHub, then enter the path here, e.g. /images/blog/my-photo.jpg"
 
       - name: excerpt
         label: Excerpt
