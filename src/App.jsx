@@ -21,8 +21,6 @@ import Footer from "./components/Footer";
 import Loading from "./components/Loading";
 import AskNewLifeButton from "./components/AskNewLifeButton";
 
-import { AuthProvider } from "./context/AuthProvider";
-
 function AppInner() {
   const [isLoading, setIsLoading] = useState(true);
   const [activeSection, setActiveSection] = useState("home");
@@ -116,9 +114,5 @@ function AppInner() {
   );
 }
 export default function App() {
-  return (
-    <AuthProvider>
-      <AppInner />
-    </AuthProvider>
-  );
+  return <AppInner />;
 }
