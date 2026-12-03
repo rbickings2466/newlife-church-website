@@ -28,7 +28,14 @@ function AppInner() {
   const [activeSection, setActiveSection] = useState("home");
 
   useEffect(() => {
-    // Simulate app initialization
+    // Restore section from ?section= query param (set by blog page navigation)
+    const params = new URLSearchParams(window.location.search);
+    const section = params.get("section");
+    if (section) {
+      setActiveSection(section);
+      window.history.replaceState({}, "", "/");
+    }
+
     const timer = setTimeout(() => {
       setIsLoading(false);
     }, 1000);

@@ -49,6 +49,7 @@ export default function Header({ activeSection, setActiveSection }) {
     },
     { name: "Sermons", section: "sermons" },
     { name: "Events", section: "events" },
+    { name: "Devotionals", href: "/blog" },
     { name: "Give", section: "giving" },
     { name: "Contact", section: "contact" },
   ];
@@ -113,6 +114,19 @@ export default function Header({ activeSection, setActiveSection }) {
                       </div>
                     )}
                   </div>
+                );
+              }
+              if (item.href) {
+                return (
+                  <a
+                    key={item.href}
+                    href={item.href}
+                    className={`text-gray-700 hover:text-blue-600 px-3 py-2 rounded-md text-sm font-medium transition-colors duration-200 ${
+                      activeSection === "blog" ? "text-blue-600 font-semibold" : ""
+                    }`}
+                  >
+                    {item.name}
+                  </a>
                 );
               }
               return (
@@ -215,6 +229,20 @@ export default function Header({ activeSection, setActiveSection }) {
                         </div>
                       )}
                     </div>
+                  );
+                }
+                if (item.href) {
+                  return (
+                    <a
+                      key={item.href}
+                      href={item.href}
+                      className={`text-gray-700 hover:text-blue-600 px-3 py-2 rounded-md text-sm font-medium transition-colors duration-200 block ${
+                        activeSection === "blog" ? "text-blue-600 font-semibold" : ""
+                      }`}
+                      onClick={() => setIsMenuOpen(false)}
+                    >
+                      {item.name}
+                    </a>
                   );
                 }
                 return (
