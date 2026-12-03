@@ -6,8 +6,6 @@ import { BookOpen, Calendar, ArrowLeft } from "lucide-react";
 import { usePost } from "../hooks/usePosts";
 import { churchInfo } from "../config/siteConfig";
 
-marked.setOptions({ breaks: true });
-
 function formatDate(dateStr) {
   if (!dateStr) return "";
   const d = new Date(dateStr + "T00:00:00");
@@ -23,7 +21,7 @@ export default function BlogPostPage() {
   const post = usePost(slug);
 
   const html = useMemo(
-    () => (post ? marked.parse(post.content) : ""),
+    () => (post ? marked.parse(post.content, { breaks: true }) : ""),
     [post]
   );
 
