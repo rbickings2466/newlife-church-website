@@ -3,7 +3,7 @@ title: "Light Has a Name"
 date: "2026-12-07"
 scripture: "Isaiah 9:2–7; Micah 5:2"
 series: "The Promised Seed"
-image: "/images/blog/light-has-a-name.jpg"
+image: "/images/blog/light-has-a-name.png"
 excerpt: "Seven hundred years before Bethlehem, Isaiah gave the coming Child four names and Micah gave Him a hometown. Advent joy rests on a Person who is God come as a child."
 ---
 
